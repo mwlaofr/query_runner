@@ -1,0 +1,109 @@
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.csproj.AssemblyReference.cache
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.AssemblyInfoInputs.cache
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.AssemblyInfo.cs
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.csproj.CoreCompileInputs.cache
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\package-lock.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\package.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\QueryRunner.exe
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\QueryRunner.deps.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\QueryRunner.runtimeconfig.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\QueryRunner.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\QueryRunner.pdb
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\EPPlus.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\EPPlus.Interfaces.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\MailKit.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\MimeKit.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Npgsql.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets\msbuild.QueryRunner.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets\msbuild.build.QueryRunner.props
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QueryRunner.props
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QueryRunner.props
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\scopedcss\bundle\QueryRunner.styles.css
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\QueryRun.FEDBD414.Up2Date
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\QueryRunner.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\refint\QueryRunner.dll
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\QueryRunner.pdb
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\QueryRunner.genruntimeconfig.cache
+C:\Users\mwlaf\Desktop\QueryRunner 2\QueryRunner\queryRunner\obj\Debug\net8.0\ref\QueryRunner.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\package-lock.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\package.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\QueryRunner.exe
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\QueryRunner.deps.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\QueryRunner.runtimeconfig.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\QueryRunner.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\QueryRunner.pdb
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\EPPlus.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\EPPlus.Interfaces.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\MailKit.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\MimeKit.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Npgsql.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.csproj.AssemblyReference.cache
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.AssemblyInfoInputs.cache
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.AssemblyInfo.cs
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.csproj.CoreCompileInputs.cache
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.sourcelink.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets\msbuild.QueryRunner.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets\msbuild.build.QueryRunner.props
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QueryRunner.props
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QueryRunner.props
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\scopedcss\bundle\QueryRunner.styles.css
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRun.FEDBD414.Up2Date
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\refint\QueryRunner.dll
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.pdb
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\QueryRunner.genruntimeconfig.cache
+C:\Users\mwlaf\Desktop\azureCase\CASE_20Estag\QueryRunner\QueryRunner\obj\Debug\net8.0\ref\QueryRunner.dll
